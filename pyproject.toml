@@ -1,15 +1,15 @@
-
 [project]
 name = "x-scrape-test"
 version = "0.1.0"
-description = "Sample X post keyword search using snscrape"
+description = "Sample X post keyword search using twscrape"
 readme = "README.md"
 authors = [
     { name = "philosophynote", email = "adverdest@gmail.com" }
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "snscrape>=0.7.0,<0.8"
+    "python-dotenv>=1.0,<2.0",
+    "twscrape>=0.14,<0.15"
 ]
 
 [project.scripts]

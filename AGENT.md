@@ -1,10 +1,11 @@
 # x-scrape-test
 
-[snscrape](https://github.com/JustAnotherArchivist/snscrape)を利用して
+[twscrape](https://github.com/vladkens/twscrape) を利用して
 Xのポストをキーワード検索するサンプルコードです。
 回答は日本語でお願いします。
 シェルはzshを想定しています。
 
+.envの内容は絶対に読み込まないでください
 
 ## Development Guidelines
 
