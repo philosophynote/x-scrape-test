@@ -29,3 +29,8 @@ include = [
     "main.py",
     "src/x_scrape_test",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0,<9.0",
+]
